@@ -1,0 +1,1 @@
+# TradePulse application package
